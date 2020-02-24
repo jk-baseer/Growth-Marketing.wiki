@@ -1,1 +1,3 @@
 Welcome to the Growth-Marketing wiki!
+
+This guide is one of the extensive piece I have wrote taking few weeks to help out mid career professionals and students. I started with clarification of Growth Marketing vs Digital Marketing vs Analytics vs Data Engineering vs Data Science. Then went on explaining taking a different route in marketing. Finally finishing with resources and tools to learn each role. Definitely this will useful for most of the doubts you have!
